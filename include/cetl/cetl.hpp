@@ -120,7 +120,7 @@
 /// @def CETL_VERSION_MINOR
 /// CETL minor version.
 /// Minor versions shall only add to CETL or modify it in a backwards compatible way.
-#define CETL_VERSION_MINOR 1
+#define CETL_VERSION_MINOR 2
 
 /// @def CETL_VERSION_MAJOR
 /// CETL Major version.
